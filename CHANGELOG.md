@@ -4,6 +4,16 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (159) · 2026-11-28
+
+Built-in Palmhelm Bridge 0.3.17 (unchanged).
+
+### New
+- Palmhelm now updates itself. From this version on, new versions download in the background and install when you quit Palmhelm, so the next launch runs the new version. "Check for Updates…" is in the menu bar menu and in Settings › About, where you can also turn off automatic checking or automatic downloading. Install this version by hand once; later versions arrive automatically.
+
+### Improved
+- If you had turned off automatic update checks, they stay off after this update. The old "skip this version" choice is reset.
+
 ## 1.0 (158) · 2026-11-28
 
 Built-in Palmhelm Bridge 0.3.17 (previously 0.3.16).

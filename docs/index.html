@@ -135,6 +135,12 @@ h1{text-wrap:balance}
       <div class="card"><h3>审批与提问提醒</h3><p>审批和提问到达时提醒你，在手机上直接处理。</p></div>
       <div class="card"><h3>局域网与 Tailscale 直连</h3><p>同一局域网或经 Tailscale 直连 Mac。对话与数据在设备之间直接传输，没有 Palmhelm 自己的服务器。</p></div>
       <div class="card"><h3>Mac 内置 Bridge</h3><p>菜单栏与刘海常驻，Bridge 由 App 启动与停止，不需要另外安装服务。</p></div>
+      <div class="card"><h3>远程模式（Mac）</h3><p>在一台 Mac 上连接另一台 Mac 的 Bridge，查看那里的会话。获得控制权限后，也能发消息、处理审批。</p></div>
+      <div class="card"><h3>消息账本与发送时机（Mac）</h3><p>按会话查看消息的排队、送达和停止记录。发送前可选本轮结束后再发，或设定 1 小时、24 小时的发送期限。</p></div>
+      <div class="card"><h3>把任务交给 agent（Mac）</h3><p>在 Mac App 里选一个 GitHub Issue，或手写一段任务，交给指定的会话。</p></div>
+      <div class="card"><h3>阅读与复制（Mac）</h3><p>会话里的 Markdown 表格按列对齐显示；会话可以改名；悬停消息或代码块即可复制整条消息或其中的代码。</p></div>
+      <div class="card"><h3>更多 agent 的额度与用量（Mac）</h3><p>账户额度显示 Antigravity（agy）与 Qoder 的额度，agy 会话计入用量统计。</p></div>
+      <div class="card"><h3>Apple Watch 语音回复</h3><p>在手表上口述回复，由配对的 iPhone 转写，在手表上确认文字后发送。</p></div>
     </div>
   </section>
   <section id="install-zh">
@@ -147,7 +153,7 @@ h1{text-wrap:balance}
       <li><span class="num">5</span><div><p>离开局域网时，用 Tailscale 连接同一台 Mac。iPhone 版在<a href="https://apps.apple.com/us/app/palmhelm/id6833474015">美区 App Store</a>免费下载（国区暂未上架）。</p></div></li>
     </ol>
     <h3 class="sub">更新</h3>
-    <p>已安装的用户下载新的 Palmhelm.dmg，拖入“应用程序”覆盖即可。数据保存在 Mac 的数据目录里，位于 App 之外，替换 App 不影响这些数据。</p>
+    <p>从 1.0 (159) 起，开启自动下载时，Palmhelm 会在后台下载新版本，退出时安装；也可以在菜单栏菜单或「设置 › 关于」里手动检查更新。更早的版本需要先下载新的 Palmhelm.dmg，拖入“应用程序”覆盖一次。数据保存在 Mac 的数据目录里，位于 App 之外，替换 App 不影响这些数据。</p>
     <h3 class="sub">命令行用户：只用 Bridge</h3>
     <p>推荐安装 Palmhelm for Mac。习惯命令行、不想装 Mac App 时，也可以单独运行 Palmhelm Bridge：从 <a href="https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.19">bridge-0.3.19</a> 下载对应芯片的二进制（Apple 芯片或 Intel，macOS 13 或更高版本），运行 <code>palmhelm-bridge up</code> 启动，再运行 <code>palmhelm-bridge pair --qr</code> 用 iPhone 扫码配对。完整步骤见该版本的发行说明。</p>
   </section>
@@ -175,6 +181,12 @@ h1{text-wrap:balance}
       <div class="card"><h3>Approval and question alerts</h3><p>Get alerted when an approval or question arrives, and answer it on your phone.</p></div>
       <div class="card"><h3>LAN and Tailscale direct</h3><p>Connect straight to your Mac on the same network or over Tailscale. Conversations and data travel directly between devices, with no Palmhelm server in between.</p></div>
       <div class="card"><h3>Built-in Bridge on Mac</h3><p>Lives in the menu bar and the notch. The app starts and stops the Bridge; no separate service to install.</p></div>
+      <div class="card"><h3>Remote mode (Mac)</h3><p>Connect to the Bridge on another Mac to see its sessions. With control permission you can also send messages and handle approvals.</p></div>
+      <div class="card"><h3>Message ledger and send timing (Mac)</h3><p>See queued, delivered and stopped messages for each session. Before sending, choose to send after the current turn or set a one-hour or 24-hour deadline.</p></div>
+      <div class="card"><h3>Hand tasks to an agent (Mac)</h3><p>In the Mac app, pick a GitHub issue or write a task and send it to a session you choose.</p></div>
+      <div class="card"><h3>Reading and copying (Mac)</h3><p>Markdown tables in conversations line up in columns, conversations can be renamed, and hovering over a message or code block lets you copy the whole message or just the code.</p></div>
+      <div class="card"><h3>Quotas and usage for more agents (Mac)</h3><p>Account quota shows Antigravity (agy) and Qoder limits, and agy conversations count toward Usage.</p></div>
+      <div class="card"><h3>Apple Watch voice replies</h3><p>Dictate a reply on your watch; your paired iPhone transcribes it, and you confirm the text on the watch before it's sent.</p></div>
     </div>
   </section>
   <section id="install-en">
@@ -187,7 +199,7 @@ h1{text-wrap:balance}
       <li><span class="num">5</span><div><p>Away from your network, connect to the same Mac over Tailscale. Get the iPhone app free on the <a href="https://apps.apple.com/us/app/palmhelm/id6833474015">App Store</a> (US).</p></div></li>
     </ol>
     <h3 class="sub">Updates</h3>
-    <p>To update, download the new Palmhelm.dmg and drag it into Applications to replace the app. Your data is stored in the Mac's data directory, outside the app, and replacing the app does not affect it.</p>
+    <p>From 1.0 (159), when automatic downloads are on, Palmhelm downloads new versions in the background and installs them when you quit; you can also check for updates from the menu bar menu or Settings › About. On earlier versions, download the new Palmhelm.dmg once and drag it into Applications to replace the app. Your data is stored in the Mac's data directory, outside the app, and replacing the app does not affect it.</p>
     <h3 class="sub">Command-line users: Bridge only</h3>
     <p>Palmhelm for Mac is the recommended way. If you prefer the command line and would rather not install the Mac app, you can run Palmhelm Bridge on its own: download the binary for your Mac (Apple silicon or Intel, macOS 13 or later) from <a href="https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.19">bridge-0.3.19</a>, start it with <code>palmhelm-bridge up</code>, then run <code>palmhelm-bridge pair --qr</code> and scan the code with your iPhone. The release notes have the full steps.</p>
   </section>

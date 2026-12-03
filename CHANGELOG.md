@@ -4,6 +4,21 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (160) · 2026-12-03
+
+Built-in Palmhelm Bridge 0.3.19 (previously 0.3.17).
+
+### Improved
+- Hover over a message or a code block to get a copy button: it copies the whole message as Markdown, or just the code of a code block, and shows "Copied". While a message is still loading, the button copies what has loaded so far. Right-clicking the empty part of a bubble still opens the block menu.
+- Switching conversations responds faster: the highlight, title and input box switch at once and a placeholder shows while the conversation loads.
+
+### Fixed
+- When a session is paused for an identity check, "Confirm it's the same session and resume" no longer fails because of one command whose result was unknown after its instance ended.
+- Fixed a case where a nested `claude -p` in a pane made that pane's conversation unreadable: Palmhelm reads it again when the Bridge can identify a single matching Claude process in the pane's foreground.
+
+### Note
+- The built-in Bridge adds new tables to its database the first time it starts. After that, going back to 1.0 (159) or earlier with the same data directory isn't supported.
+
 ## 1.0 (159) · 2026-11-28
 
 Built-in Palmhelm Bridge 0.3.17 (unchanged).

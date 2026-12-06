@@ -4,6 +4,16 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (161) · 2026-12-05
+
+内置 Palmhelm Bridge 0.3.20（此前为 0.3.19）。
+
+### 改进
+- 内置 Bridge 为 iPhone 版即将推出的功能做好准备，Mac App 目前的使用方式不变。
+
+### 说明
+- 内置 Bridge 不改数据库，用同一个数据目录退回 1.0 (160) 没有问题。
+
 ## 1.0 (160) · 2026-12-03
 
 内置 Palmhelm Bridge 0.3.19（此前为 0.3.17）。

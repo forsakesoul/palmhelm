@@ -4,6 +4,19 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (163) · 2026-12-06
+
+内置 Palmhelm Bridge 0.3.21（未变）。
+
+### 新增
+- 「配对新设备」里新增「远程 Mac 连接」：给另一台 Mac 一条经 Tailscale 的配对链接，两台 Mac 不在同一网络也能连。链接只用这台 Mac 的 Tailscale MagicDNS 名，窗口里也列出地址、端口、配对码和短指纹，方便手动填写。
+
+### 修复
+- 远程模式经 Tailscale 连接另一台 Mac 时，不再报「地址都连不上」。原因是 macOS 在 Palmhelm 核对指纹之前就拒绝了 Bridge 在 `*.ts.net` 上的自签证书。证书仍按指纹固定，远程连接仍然只走 https。
+
+### 说明
+- 两台 Mac 都要装这一版：发起连接的 Mac 需要这个修复，被连接的 Mac 才有新入口。
+
 ## 1.0 (162) · 2026-12-06
 
 内置 Palmhelm Bridge 0.3.21（此前为 0.3.20）。

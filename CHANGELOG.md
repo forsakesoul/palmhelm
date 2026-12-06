@@ -4,6 +4,19 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (163) · 2026-12-06
+
+Built-in Palmhelm Bridge 0.3.21 (unchanged).
+
+### Added
+- "Remote Mac connection" in "Pair new device": gives another Mac a pairing link over Tailscale that keeps working when the two Macs are on different networks. The link uses only this Mac's Tailscale MagicDNS name, and the window also lists the address, port, pairing code and short fingerprint for entering by hand.
+
+### Fixed
+- In remote mode, connecting to another Mac over Tailscale no longer fails with "couldn't reach any address". macOS was rejecting the Bridge's self-signed certificate on `*.ts.net` before Palmhelm could check its fingerprint. The certificate is still pinned, and remote connections still require https.
+
+### Note
+- Both Macs need this version: the Mac that connects needs the fix, and the Mac being connected to gets the new entry.
+
 ## 1.0 (162) · 2026-12-06
 
 Built-in Palmhelm Bridge 0.3.21 (previously 0.3.20).

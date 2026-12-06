@@ -4,6 +4,16 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (164) · 2026-12-06
+
+Built-in Palmhelm Bridge 0.3.22 (previously 0.3.21).
+
+### Improved
+- Internal fixes and improvements in the built-in Bridge; nothing changes in how you use the Mac app today.
+
+### Note
+- The built-in Bridge doesn't change its database. Going back to 1.0 (163) or earlier with the same data directory is fine.
+
 ## 1.0 (163) · 2026-12-06
 
 Built-in Palmhelm Bridge 0.3.21 (unchanged).

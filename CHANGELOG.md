@@ -4,6 +4,16 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (165) · 2026-12-07
+
+Built-in Palmhelm Bridge 0.3.22 (unchanged).
+
+### Added
+- A "Paper" theme in Settings › Appearance: paper-colored pages with ink outlines, buttons with a solid drop shadow, groove-style segmented controls with a raised selected segment, square switches, and outlined cards, message bubbles and code blocks. The settings window's sidebar and every settings pane follow the theme too. The other four themes look the same as before.
+
+### Improved
+- In the new task sheet, when GitHub isn't available only the "GitHub Issue" option is disabled; "Manual request" stays available, and hovering explains why.
+
 ## 1.0 (164) · 2026-12-06
 
 Built-in Palmhelm Bridge 0.3.22 (previously 0.3.21).

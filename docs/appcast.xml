@@ -6,6 +6,14 @@
     <description>Palmhelm Mac 正式版更新源（Sparkle）。条目由发版流程追加：先发布 GitHub Release，再合入本文件。</description>
     <language>zh-CN</language>
     <item>
+      <title>Palmhelm 1.0 (165)</title>
+      <sparkle:version>165</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/forsakesoul/palmhelm/releases/tag/v1.0-165</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/forsakesoul/palmhelm/releases/download/v1.0-165/Palmhelm.dmg" length="18512750" type="application/x-apple-diskimage" sparkle:edSignature="o1soT91EM69aDyE09sZs4P8jM0UudvC3KBjOey2H4MJDNdrBQJcPtN452IKxbYpkXcW4ZrsEdZd8AnQwxOGRBg=="/>
+    </item>
+    <item>
       <title>Palmhelm 1.0 (164)</title>
       <sparkle:version>164</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>

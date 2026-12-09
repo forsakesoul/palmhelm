@@ -4,6 +4,13 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (167) · 2026-12-09
+
+Built-in Palmhelm Bridge 0.3.23 (unchanged).
+
+### Improved
+- The update window now shows what's new in the version you're updating to, in your system language (Chinese or English). The full history is still under Version History.
+
 ## 1.0 (166) · 2026-12-08
 
 Built-in Palmhelm Bridge 0.3.23 (previously 0.3.22).

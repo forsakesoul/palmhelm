@@ -6,6 +6,38 @@
     <description>Palmhelm Mac 正式版更新源（Sparkle）。条目由发版流程追加：先发布 GitHub Release，再合入本文件。</description>
     <language>zh-CN</language>
     <item>
+      <title>Palmhelm 1.0 (168)</title>
+      <sparkle:version>168</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+Built-in Palmhelm Bridge 0.3.24 (previously 0.3.23).
+
+### Added
+- Settings → Engine has a "Terminal command" section that installs `ph` into ~/.local/bin. Start Claude or Codex with `ph claude` or `ph codex`, and you can send messages to that session from your iPhone and Mac.
+- Sessions in a plain terminal (not started with `ph` or in Herdr) no longer show a message box, because they can't receive messages; a short note says so instead. The session header shows "Plain terminal" or "palmhelm run" for these sessions.
+
+### Improved
+- Scrolling to the top of a session loads older messages automatically.
+- Approvals whose result was still being confirmed settle as soon as the final state arrives from the Bridge.
+- Built-in Bridge 0.3.24: when the Bridge can't start, the reason (including which process holds the port) and a redacted diagnostic report are available, and `palmhelm-bridge diagnose` prints the report on demand.
+]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+内置 Palmhelm Bridge 0.3.24（此前为 0.3.23）。
+
+### 新增
+- 设置 → 引擎新增「终端命令」，可把 `ph` 安装到 ~/.local/bin。用 `ph claude` 或 `ph codex` 启动的会话，可以从 iPhone 和 Mac 发消息。
+- 普通终端里的会话（不是用 `ph` 启动，也不在 Herdr 里）不能接收消息，不再显示输入框，改为一行说明；会话标题区会显示“普通终端”或“palmhelm run”。
+
+### 改进
+- 会话页滚到顶部时自动加载更早的记录。
+- 结果还在核对中的审批，收到 Bridge 的最终状态后会立即确定。
+- 内置 Bridge 0.3.24：Bridge 启动失败时会说明原因（包括哪个进程占着端口）并给出脱敏的诊断报告，`palmhelm-bridge diagnose` 可以随时打印这份报告。
+]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/forsakesoul/palmhelm/releases/tag/v1.0-168</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/forsakesoul/palmhelm/releases/download/v1.0-168/Palmhelm.dmg" length="19414579" type="application/x-apple-diskimage" sparkle:edSignature="Kv/Bsd6OylPdiApBNVhHMlDPNcnOGOjsi6aM41xdejiSIWpJMiAgJ/+uCQOY01jXtuylvXf1w/XwGhPl6UWhBg=="/>
+    </item>
+    <item>
       <title>Palmhelm 1.0 (167)</title>
       <sparkle:version>167</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>

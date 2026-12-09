@@ -4,6 +4,19 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (168) · 2026-12-09
+
+Built-in Palmhelm Bridge 0.3.24 (previously 0.3.23).
+
+### Added
+- Settings → Engine has a "Terminal command" section that installs `ph` into ~/.local/bin. Start Claude or Codex with `ph claude` or `ph codex`, and you can send messages to that session from your iPhone and Mac.
+- Sessions in a plain terminal (not started with `ph` or in Herdr) no longer show a message box, because they can't receive messages; a short note says so instead. The session header shows "Plain terminal" or "palmhelm run" for these sessions.
+
+### Improved
+- Scrolling to the top of a session loads older messages automatically.
+- Approvals whose result was still being confirmed settle as soon as the final state arrives from the Bridge.
+- Built-in Bridge 0.3.24: when the Bridge can't start, the reason (including which process holds the port) and a redacted diagnostic report are available, and `palmhelm-bridge diagnose` prints the report on demand.
+
 ## 1.0 (167) · 2026-12-09
 
 Built-in Palmhelm Bridge 0.3.23 (unchanged).

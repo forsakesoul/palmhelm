@@ -23,6 +23,7 @@ Built-in Palmhelm Bridge 0.3.23 (previously 0.3.22).
 - Built-in Bridge 0.3.23: sessions started with `palmhelm-bridge run claude` (or `codex`) show up on your iPhone and Mac and accept messages from the app; Claude and Codex sessions in a plain terminal (no Herdr) are listed with approvals (sending is read-only); Claude's model list for new sessions includes Haiku; agents that are only found through your shell configuration are no longer reported as "not detected".
 
 ### Fixed
+- Scrolling up with the mouse wheel keeps loading earlier history instead of stopping after a few pages.
 - The same message no longer shows twice on the Mac and the iPhone, including in very large sessions.
 - The first message sent to a just-started Codex session is no longer treated as going to a replaced instance.
 - After Claude compacts its context you can still scroll back to the earlier messages.
@@ -30,7 +31,7 @@ Built-in Palmhelm Bridge 0.3.23 (previously 0.3.22).
 
 ### Note
 - Codex users: reinstall the Codex hook once in Settings and trust it in Codex, otherwise Codex approvals keep the old 9-minute limit. Claude's hook updates itself when the app starts.
-- Update Palmhelm on your iPhone too, so the long approval countdown reads correctly there.
+- The iPhone app needs its next update to show approval countdowns longer than an hour as hours:minutes:seconds; until then it may show only minutes.
 - The built-in Bridge doesn't change its database schema.
 
 ## 1.0 (165) · 2026-12-07

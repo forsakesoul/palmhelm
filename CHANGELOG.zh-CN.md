@@ -23,6 +23,7 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 - 内置 Bridge 0.3.23：用 `palmhelm-bridge run claude`（或 `codex`）启动的会话会出现在 iPhone 与 Mac 上并可在 App 里发消息；不经 Herdr、在普通终端里运行的 Claude、Codex 会话也会列出并可审批（发送为只读）；新建会话时 Claude 的模型清单新增 Haiku；只在 shell 配置里能找到的 agent 不再被报告为「未检测到」。
 
 ### 修复
+- 用鼠标滚轮往上翻时，会继续加载更早的历史，不再翻几页就停住。
 - 同一条消息不再在 Mac 与 iPhone 上显示两条，会话很大时也一样。
 - 刚启动的 Codex 会话，第一条消息不再被判成发给了被替换的实例。
 - Claude 压缩上下文之后，仍能往上翻到压缩前的消息。
@@ -30,7 +31,7 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 ### 说明
 - Codex 用户：请在设置里重装一次 Codex 钩子并在 Codex 中信任，否则 Codex 的审批仍按原来的 9 分钟。Claude 的钩子会在 App 启动时自动更新。
-- iPhone 上的 Palmhelm 也请一起更新，长倒计时才会正确显示。
+- iPhone 版要到下一次更新后，超过一小时的审批倒计时才会显示为“时:分:秒”；在那之前可能只显示分钟。
 - 内置 Bridge 不改数据库结构。
 
 ## 1.0 (165) · 2026-12-07

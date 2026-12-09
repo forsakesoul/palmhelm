@@ -4,6 +4,13 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (167) · 2026-12-09
+
+内置 Palmhelm Bridge 0.3.23（与上一版相同）。
+
+### 改进
+- 更新窗口会按系统语言（中文或英文）显示这一版更新了什么，完整历史仍在「版本历史」里。
+
 ## 1.0 (166) · 2026-12-08
 
 内置 Palmhelm Bridge 0.3.23（原为 0.3.22）。

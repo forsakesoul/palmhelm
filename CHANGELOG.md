@@ -4,6 +4,36 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (166) · 2026-12-08
+
+Built-in Palmhelm Bridge 0.3.23 (previously 0.3.22).
+
+### Added
+- Approvals can wait up to 24 hours instead of 10 minutes. A remaining time of one hour or more is shown as hours:minutes:seconds on the approval card, the confirm page and the notch.
+- Ordinary approval cards have a "Back to terminal" button: the terminal shows its own prompt right away. Stale approvals are cleared when you answer in the terminal, end the session or restart the Bridge.
+- If the network drops or the Bridge can't be reached while you allow, deny, answer, send back or hand back an approval, the card now says "Delivery pending confirmation", keeps your choice, and settles it after reconnecting. Nothing is sent twice.
+- Settings has a "Favorite folders" page: add a folder with the system folder panel, or remove one (the folder itself is never deleted). Folders that no longer exist are marked. They appear when you start a new session from your iPhone.
+- Sessions of closed panes move out of the sidebar into a collapsed "Recently closed" section and, after 7 days, into "Archived". Members of the same team merge into one row. The state is shared with your iPhone.
+- An idle agent that still has background commands running shows "Idle · background commands running", and sending to it asks for confirmation first.
+- If another Palmhelm copy left a Bridge running in the background, this app no longer takes over silently: it asks, then stops it and starts its own. If that other app is still open, it asks you to quit it first.
+- With the Paper theme, the Dock icon switches to the paper version too (also on the main window's brand mark and the About page).
+- When the Bridge fails to start, the message now says what happened and what to do, including which process holds the port. Settings and the log page have a "Report a problem…" button that shows a redacted diagnostic first; nothing is uploaded.
+
+### Improved
+- Built-in Bridge 0.3.23: sessions started with `palmhelm-bridge run claude` (or `codex`) show up on your iPhone and Mac and accept messages from the app; Claude and Codex sessions in a plain terminal (no Herdr) are listed with approvals (sending is read-only); Claude's model list for new sessions includes Haiku; agents that are only found through your shell configuration are no longer reported as "not detected".
+
+### Fixed
+- Scrolling up with the mouse wheel keeps loading earlier history instead of stopping after a few pages.
+- The same message no longer shows twice on the Mac and the iPhone, including in very large sessions.
+- The first message sent to a just-started Codex session is no longer treated as going to a replaced instance.
+- After Claude compacts its context you can still scroll back to the earlier messages.
+- A brand-new Claude session says "no transcript yet" instead of "session file not found".
+
+### Note
+- Codex users: reinstall the Codex hook once in Settings and trust it in Codex, otherwise Codex approvals keep the old 9-minute limit. Claude's hook updates itself when the app starts.
+- The iPhone app needs its next update to show approval countdowns longer than an hour as hours:minutes:seconds; until then it may show only minutes.
+- The built-in Bridge doesn't change its database schema.
+
 ## 1.0 (165) · 2026-12-07
 
 Built-in Palmhelm Bridge 0.3.22 (unchanged).

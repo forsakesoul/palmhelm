@@ -6,6 +6,26 @@
     <description>Palmhelm Mac 正式版更新源（Sparkle）。条目由发版流程追加：先发布 GitHub Release，再合入本文件。</description>
     <language>zh-CN</language>
     <item>
+      <title>Palmhelm 1.0 (167)</title>
+      <sparkle:version>167</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+Built-in Palmhelm Bridge 0.3.23 (unchanged).
+
+### Improved
+- The update window now shows what's new in the version you're updating to, in your system language (Chinese or English). The full history is still under Version History.
+]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+内置 Palmhelm Bridge 0.3.23（与上一版相同）。
+
+### 改进
+- 更新窗口会按系统语言（中文或英文）显示这一版更新了什么，完整历史仍在「版本历史」里。
+]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/forsakesoul/palmhelm/releases/tag/v1.0-167</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/forsakesoul/palmhelm/releases/download/v1.0-167/Palmhelm.dmg" length="19350414" type="application/x-apple-diskimage" sparkle:edSignature="YomMr/GYEeZf++0qqi4NBxuzkQUEVSCIcedan08AGJJSLa5vElV1RKmxo9g9pByzFzS49aNJ3bY+NySvvk3LAA=="/>
+    </item>
+    <item>
       <title>Palmhelm 1.0 (166)</title>
       <sparkle:version>166</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>

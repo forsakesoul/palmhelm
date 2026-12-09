@@ -10,6 +10,64 @@
       <sparkle:version>166</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+Built-in Palmhelm Bridge 0.3.23 (previously 0.3.22).
+
+### Added
+- Approvals can wait up to 24 hours instead of 10 minutes. A remaining time of one hour or more is shown as hours:minutes:seconds on the approval card, the confirm page and the notch.
+- Ordinary approval cards have a "Back to terminal" button: the terminal shows its own prompt right away. Stale approvals are cleared when you answer in the terminal, end the session or restart the Bridge.
+- If the network drops or the Bridge can't be reached while you allow, deny, answer, send back or hand back an approval, the card now says "Delivery pending confirmation", keeps your choice, and settles it after reconnecting. Nothing is sent twice.
+- Settings has a "Favorite folders" page: add a folder with the system folder panel, or remove one (the folder itself is never deleted). Folders that no longer exist are marked. They appear when you start a new session from your iPhone.
+- Sessions of closed panes move out of the sidebar into a collapsed "Recently closed" section and, after 7 days, into "Archived". Members of the same team merge into one row. The state is shared with your iPhone.
+- An idle agent that still has background commands running shows "Idle · background commands running", and sending to it asks for confirmation first.
+- If another Palmhelm copy left a Bridge running in the background, this app no longer takes over silently: it asks, then stops it and starts its own. If that other app is still open, it asks you to quit it first.
+- With the Paper theme, the Dock icon switches to the paper version too (also on the main window's brand mark and the About page).
+- When the Bridge fails to start, the message now says what happened and what to do, including which process holds the port. Settings and the log page have a "Report a problem…" button that shows a redacted diagnostic first; nothing is uploaded.
+
+### Improved
+- Built-in Bridge 0.3.23: sessions started with `palmhelm-bridge run claude` (or `codex`) show up on your iPhone and Mac and accept messages from the app; Claude and Codex sessions in a plain terminal (no Herdr) are listed with approvals (sending is read-only); Claude's model list for new sessions includes Haiku; agents that are only found through your shell configuration are no longer reported as "not detected".
+
+### Fixed
+- Scrolling up with the mouse wheel keeps loading earlier history instead of stopping after a few pages.
+- The same message no longer shows twice on the Mac and the iPhone, including in very large sessions.
+- The first message sent to a just-started Codex session is no longer treated as going to a replaced instance.
+- After Claude compacts its context you can still scroll back to the earlier messages.
+- A brand-new Claude session says "no transcript yet" instead of "session file not found".
+
+### Note
+- Codex users: reinstall the Codex hook once in Settings and trust it in Codex, otherwise Codex approvals keep the old 9-minute limit. Claude's hook updates itself when the app starts.
+- The iPhone app needs its next update to show approval countdowns longer than an hour as hours:minutes:seconds; until then it may show only minutes.
+- The built-in Bridge doesn't change its database schema.
+]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+内置 Palmhelm Bridge 0.3.23（原为 0.3.22）。
+
+### 新增
+- 审批最长可以等 24 小时，原来是 10 分钟。剩余 1 小时及以上时，审批卡、确认页和刘海按「时:分:秒」显示。
+- 普通审批卡新增「交回终端」按钮：点一下，终端立刻出现原生询问。你在终端里作答、结束会话或重启 Bridge 时，残留的审批会自动撤下。
+- 允许、拒绝、提交答案、打回或交回终端时，如果网络中断或连不上 Bridge，卡片会显示「送达待确认」、保留你的选择，重连后自动核对再结算，不会重复发送。
+- 设置新增「常用目录」页：用系统文件夹面板添加，或移除（不会删除文件夹本身）；已不存在的目录会标出。从 iPhone 新建会话时会出现在目录列表里。
+- 窗格已关闭的会话离开侧栏，进入收起的「最近关闭」，7 天后进入「已归档」；同一编组的成员合并为一行。整理状态与 iPhone 同步。
+- 空闲的 agent 仍有后台命令在运行时，显示「空闲 · 后台命令运行中」，往里发消息前会先确认。
+- 另一份 Palmhelm 在后台留下了 Bridge 时，这份 App 不再悄悄接管：先询问，确认后停止它并启动自己的；另一份 App 还开着时，会提示先退出。
+- 纸感主题下，程序坞图标也换成纸感版（主窗口品牌位和「关于」页同步）。
+- Bridge 启动失败时，提示会说明发生了什么、下一步怎么做，包括占用端口的进程。设置与日志页新增「报告问题…」，先预览脱敏后的诊断信息，不会自动上传。
+
+### 改进
+- 内置 Bridge 0.3.23：用 `palmhelm-bridge run claude`（或 `codex`）启动的会话会出现在 iPhone 与 Mac 上并可在 App 里发消息；不经 Herdr、在普通终端里运行的 Claude、Codex 会话也会列出并可审批（发送为只读）；新建会话时 Claude 的模型清单新增 Haiku；只在 shell 配置里能找到的 agent 不再被报告为「未检测到」。
+
+### 修复
+- 用鼠标滚轮往上翻时，会继续加载更早的历史，不再翻几页就停住。
+- 同一条消息不再在 Mac 与 iPhone 上显示两条，会话很大时也一样。
+- 刚启动的 Codex 会话，第一条消息不再被判成发给了被替换的实例。
+- Claude 压缩上下文之后，仍能往上翻到压缩前的消息。
+- 新建的 Claude 会话提示「还没有会话记录」，不再提示「没找到会话文件」。
+
+### 说明
+- Codex 用户：请在设置里重装一次 Codex 钩子并在 Codex 中信任，否则 Codex 的审批仍按原来的 9 分钟。Claude 的钩子会在 App 启动时自动更新。
+- iPhone 版要到下一次更新后，超过一小时的审批倒计时才会显示为“时:分:秒”；在那之前可能只显示分钟。
+- 内置 Bridge 不改数据库结构。
+]]></description>
       <sparkle:fullReleaseNotesLink>https://github.com/forsakesoul/palmhelm/releases/tag/v1.0-166</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/forsakesoul/palmhelm/releases/download/v1.0-166/Palmhelm.dmg" length="19350871" type="application/x-apple-diskimage" sparkle:edSignature="21dIRdPcRhqv3WGvHqAuKb+WK5Py3mIq1Xtb9SLk/hnClVrMiLcanYKE6FIq7ZF/WAu4EYEVa6A0Le1RxAQACQ=="/>
     </item>

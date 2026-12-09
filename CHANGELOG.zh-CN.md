@@ -4,6 +4,19 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (168) · 2026-12-09
+
+内置 Palmhelm Bridge 0.3.24（此前为 0.3.23）。
+
+### 新增
+- 设置 → 引擎新增「终端命令」，可把 `ph` 安装到 ~/.local/bin。用 `ph claude` 或 `ph codex` 启动的会话，可以从 iPhone 和 Mac 发消息。
+- 普通终端里的会话（不是用 `ph` 启动，也不在 Herdr 里）不能接收消息，不再显示输入框，改为一行说明；会话标题区会显示“普通终端”或“palmhelm run”。
+
+### 改进
+- 会话页滚到顶部时自动加载更早的记录。
+- 结果还在核对中的审批，收到 Bridge 的最终状态后会立即确定。
+- 内置 Bridge 0.3.24：Bridge 启动失败时会说明原因（包括哪个进程占着端口）并给出脱敏的诊断报告，`palmhelm-bridge diagnose` 可以随时打印这份报告。
+
 ## 1.0 (167) · 2026-12-09
 
 内置 Palmhelm Bridge 0.3.23（与上一版相同）。

@@ -31,7 +31,7 @@ Built-in Palmhelm Bridge 0.3.23 (previously 0.3.22).
 ### Note
 - Codex users: reinstall the Codex hook once in Settings and trust it in Codex, otherwise Codex approvals keep the old 9-minute limit. Claude's hook updates itself when the app starts.
 - Update Palmhelm on your iPhone too, so the long approval countdown reads correctly there.
-- The built-in Bridge doesn't change its database schema. Going back to 1.0 (165) with the same data directory is fine.
+- The built-in Bridge doesn't change its database schema.
 
 ## 1.0 (165) · 2026-12-07
 

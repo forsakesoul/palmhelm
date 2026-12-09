@@ -31,7 +31,7 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 ### 说明
 - Codex 用户：请在设置里重装一次 Codex 钩子并在 Codex 中信任，否则 Codex 的审批仍按原来的 9 分钟。Claude 的钩子会在 App 启动时自动更新。
 - iPhone 上的 Palmhelm 也请一起更新，长倒计时才会正确显示。
-- 内置 Bridge 不改数据库结构。用同一个数据目录退回 1.0 (165) 没有问题。
+- 内置 Bridge 不改数据库结构。
 
 ## 1.0 (165) · 2026-12-07
 

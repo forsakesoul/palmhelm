@@ -4,6 +4,13 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (172) · 2026-12-09
+
+Built-in Palmhelm Bridge 0.3.25.
+
+### Fixed
+- A message you send from Palmhelm to a session started with `ph claude` (or `palmhelm-bridge run`) is marked done once the agent's reply ends, instead of staying at "Delivered · turn in progress" and later showing as unconfirmed.
+
 ## 1.0 (171) · 2026-12-09
 
 Built-in Palmhelm Bridge 0.3.24 (unchanged).

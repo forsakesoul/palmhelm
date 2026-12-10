@@ -4,6 +4,13 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (172) · 2026-12-09
+
+内置 Palmhelm Bridge 0.3.25。
+
+### 修复
+- 从 Palmhelm 发给用 `ph claude`（或 `palmhelm-bridge run`）启动的会话的消息，在 agent 回复结束后标为已完成，不再一直停在“已送达 · 回合进行中”、之后变成送达待确认。
+
 ## 1.0 (171) · 2026-12-09
 
 内置 Palmhelm Bridge 0.3.24（不变）。

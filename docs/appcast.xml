@@ -6,6 +6,26 @@
     <description>Palmhelm Mac 正式版更新源（Sparkle）。条目由发版流程追加：先发布 GitHub Release，再合入本文件。</description>
     <language>zh-CN</language>
     <item>
+      <title>Palmhelm 1.0 (172)</title>
+      <sparkle:version>172</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+    Built-in Palmhelm Bridge 0.3.25.
+
+    ### Fixed
+    - A message you send from Palmhelm to a session started with `ph claude` (or `palmhelm-bridge run`) is marked done once the agent's reply ends, instead of staying at "Delivered · turn in progress" and later showing as unconfirmed.
+    ]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+    内置 Palmhelm Bridge 0.3.25。
+
+    ### 修复
+    - 从 Palmhelm 发给用 `ph claude`（或 `palmhelm-bridge run`）启动的会话的消息，在 agent 回复结束后标为已完成，不再一直停在“已送达 · 回合进行中”、之后变成送达待确认。
+    ]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/forsakesoul/palmhelm/releases/tag/v1.0-172</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/forsakesoul/palmhelm/releases/download/v1.0-172/Palmhelm.dmg" length="19436258" type="application/x-apple-diskimage" sparkle:edSignature="WEnDp3VYmJKAS7CD/M/YcUGHaf7yEg2ZZlcHUGDHbHXU1iS7IibswmL/ydCfyOpft/bQlPnCv/7V+DwohREoAw=="/>
+    </item>
+    <item>
       <title>Palmhelm 1.0 (171)</title>
       <sparkle:version>171</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>

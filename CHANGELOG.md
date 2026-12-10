@@ -4,6 +4,14 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (169) · 2026-12-09
+
+Built-in Palmhelm Bridge 0.3.24 (unchanged).
+
+### Fixed
+- Times on inbox approval cards and alerts keep updating and show how long ago something arrived, instead of staying at "in 0 seconds".
+- Sessions under Recently closed open normally instead of jumping back to the previous selection. If the Bridge can no longer read a session's transcript, a short explanation replaces the raw error.
+
 ## 1.0 (168) · 2026-12-09
 
 Built-in Palmhelm Bridge 0.3.24 (previously 0.3.23).

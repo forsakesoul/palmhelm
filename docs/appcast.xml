@@ -6,6 +6,30 @@
     <description>Palmhelm Mac 正式版更新源（Sparkle）。条目由发版流程追加：先发布 GitHub Release，再合入本文件。</description>
     <language>zh-CN</language>
     <item>
+      <title>Palmhelm 1.0 (171)</title>
+      <sparkle:version>171</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+Built-in Palmhelm Bridge 0.3.24 (unchanged).
+
+### Fixed
+- A session opened from Recently closed stays in that section and is highlighted, instead of moving out of the list.
+- Sessions that are no longer on the Bridge show their name at the top instead of "Chat".
+- When a session is no longer on the Bridge, the Retry button for reading its transcript is no longer shown, since it can't succeed.
+]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+内置 Palmhelm Bridge 0.3.24（不变）。
+
+### 修复
+- 从「最近关闭」打开的会话会留在这个分区并高亮，不再从列表里消失。
+- 已不在 Bridge 列表里的会话，顶部显示会话名，不再显示「对话」。
+- 会话已不在 Bridge 列表里时，不再显示读取会话记录的「重试」按钮（重试也读不到）。
+]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/forsakesoul/palmhelm/releases/tag/v1.0-171</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/forsakesoul/palmhelm/releases/download/v1.0-171/Palmhelm.dmg" length="19435461" type="application/x-apple-diskimage" sparkle:edSignature="zJl72gAF94OnkqDJpw3JY9U0VoLFYCSxRGl6/zbRnEKAg91dNYsYi8RHTzmtEdwqG/xhBsxd0nctLYzTJzOoCg=="/>
+    </item>
+    <item>
       <title>Palmhelm 1.0 (170)</title>
       <sparkle:version>170</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>

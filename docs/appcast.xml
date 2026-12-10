@@ -6,6 +6,26 @@
     <description>Palmhelm Mac 正式版更新源（Sparkle）。条目由发版流程追加：先发布 GitHub Release，再合入本文件。</description>
     <language>zh-CN</language>
     <item>
+      <title>Palmhelm 1.0 (170)</title>
+      <sparkle:version>170</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+Built-in Palmhelm Bridge 0.3.24 (unchanged).
+
+### Fixed
+- Palmhelm no longer uses a lot of CPU when its window is in the background while a conversation is still loading. Loading placeholders stop animating when the window isn't active, and after 10 seconds.
+]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+内置 Palmhelm Bridge 0.3.24（不变）。
+
+### 修复
+- Palmhelm 窗口在后台、会话还没加载出来时，不再持续占用大量 CPU：窗口不在前台时加载占位条不再闪动，超过 10 秒也会停下。
+]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/forsakesoul/palmhelm/releases/tag/v1.0-170</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/forsakesoul/palmhelm/releases/download/v1.0-170/Palmhelm.dmg" length="19431341" type="application/x-apple-diskimage" sparkle:edSignature="kIAHKo6GA0oXeLGuCHV0SjS/ViXBSoCsCZTyiMLOKdXSP58vn2nwAFboTnq7ARGZA61hXlTDETAQ+44K27MVDQ=="/>
+    </item>
+    <item>
       <title>Palmhelm 1.0 (169)</title>
       <sparkle:version>169</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>

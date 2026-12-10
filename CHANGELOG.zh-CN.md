@@ -4,6 +4,13 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (170) · 2026-12-09
+
+内置 Palmhelm Bridge 0.3.24（不变）。
+
+### 修复
+- Palmhelm 窗口在后台、会话还没加载出来时，不再持续占用大量 CPU：窗口不在前台时加载占位条不再闪动，超过 10 秒也会停下。
+
 ## 1.0 (169) · 2026-12-09
 
 内置 Palmhelm Bridge 0.3.24（不变）。

@@ -4,6 +4,13 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (170) · 2026-12-09
+
+Built-in Palmhelm Bridge 0.3.24 (unchanged).
+
+### Fixed
+- Palmhelm no longer uses a lot of CPU when its window is in the background while a conversation is still loading. Loading placeholders stop animating when the window isn't active, and after 10 seconds.
+
 ## 1.0 (169) · 2026-12-09
 
 Built-in Palmhelm Bridge 0.3.24 (unchanged).

@@ -4,6 +4,15 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (171) · 2026-12-09
+
+Built-in Palmhelm Bridge 0.3.24 (unchanged).
+
+### Fixed
+- A session opened from Recently closed stays in that section and is highlighted, instead of moving out of the list.
+- Sessions that are no longer on the Bridge show their name at the top instead of "Chat".
+- When a session is no longer on the Bridge, the Retry button for reading its transcript is no longer shown, since it can't succeed.
+
 ## 1.0 (170) · 2026-12-09
 
 Built-in Palmhelm Bridge 0.3.24 (unchanged).

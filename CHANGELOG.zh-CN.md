@@ -4,6 +4,15 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (171) · 2026-12-09
+
+内置 Palmhelm Bridge 0.3.24（不变）。
+
+### 修复
+- 从「最近关闭」打开的会话会留在这个分区并高亮，不再从列表里消失。
+- 已不在 Bridge 列表里的会话，顶部显示会话名，不再显示「对话」。
+- 会话已不在 Bridge 列表里时，不再显示读取会话记录的「重试」按钮（重试也读不到）。
+
 ## 1.0 (170) · 2026-12-09
 
 内置 Palmhelm Bridge 0.3.24（不变）。

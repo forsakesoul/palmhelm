@@ -4,6 +4,15 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (173) · 2026-12-10
+
+Built-in Palmhelm Bridge 0.3.26.
+
+### Improved
+- With the Paper theme, the Search, Archived, Remote Mac and Pairing windows now use the paper background for the title bar and list instead of system white.
+- The search hint now follows what you type (type at least 2 characters / press Return to search).
+- The bundled Bridge logs why a lock-screen push was skipped or accepted.
+
 ## 1.0 (172) · 2026-12-09
 
 Built-in Palmhelm Bridge 0.3.25.

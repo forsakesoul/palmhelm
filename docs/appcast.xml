@@ -6,6 +6,30 @@
     <description>Palmhelm Mac 正式版更新源（Sparkle）。条目由发版流程追加：先发布 GitHub Release，再合入本文件。</description>
     <language>zh-CN</language>
     <item>
+      <title>Palmhelm 1.0 (173)</title>
+      <sparkle:version>173</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+Built-in Palmhelm Bridge 0.3.26.
+
+### Improved
+- With the Paper theme, the Search, Archived, Remote Mac and Pairing windows now use the paper background for the title bar and list instead of system white.
+- The search hint now follows what you type (type at least 2 characters / press Return to search).
+- The bundled Bridge logs why a lock-screen push was skipped or accepted.
+    ]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+内置 Palmhelm Bridge 0.3.26。
+
+### 改进
+- 纸感主题下，搜索、已归档、远程 Mac 连接、配对窗口的标题栏和列表改用纸色页底，不再是系统白底。
+- 搜索提示随输入变化（至少输入 2 个字符 / 按回车搜索会话内容）。
+- 内置 Bridge 日志记下锁屏推送未发送或已接受的原因。
+    ]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/forsakesoul/palmhelm/releases/tag/v1.0-173</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/forsakesoul/palmhelm/releases/download/v1.0-173/Palmhelm.dmg" length="19605052" type="application/x-apple-diskimage" sparkle:edSignature="Fqj2f3foGUUbCAkhxKkwxTKmfgr4Kaj8PEQLmFF1jkUUT7kOEobaBnXXiZiF4B1z9QCaiEEwyIFGhGnMlXX5Cw=="/>
+    </item>
+    <item>
       <title>Palmhelm 1.0 (172)</title>
       <sparkle:version>172</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>

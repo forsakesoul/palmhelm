@@ -4,6 +4,15 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (173) · 2026-12-10
+
+内置 Palmhelm Bridge 0.3.26。
+
+### 改进
+- 纸感主题下，搜索、已归档、远程 Mac 连接、配对窗口的标题栏和列表改用纸色页底，不再是系统白底。
+- 搜索提示随输入变化（至少输入 2 个字符 / 按回车搜索会话内容）。
+- 内置 Bridge 日志记下锁屏推送未发送或已接受的原因。
+
 ## 1.0 (172) · 2026-12-09
 
 内置 Palmhelm Bridge 0.3.25。

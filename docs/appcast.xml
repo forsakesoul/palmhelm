@@ -6,6 +6,28 @@
     <description>Palmhelm Mac 正式版更新源（Sparkle）。条目由发版流程追加：先发布 GitHub Release，再合入本文件。</description>
     <language>zh-CN</language>
     <item>
+      <title>Palmhelm 1.0 (169)</title>
+      <sparkle:version>169</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+Built-in Palmhelm Bridge 0.3.24 (unchanged).
+
+### Fixed
+- Times on inbox approval cards and alerts keep updating and show how long ago something arrived, instead of staying at "in 0 seconds".
+- Sessions under Recently closed open normally instead of jumping back to the previous selection. If the Bridge can no longer read a session's transcript, a short explanation replaces the raw error.
+]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+内置 Palmhelm Bridge 0.3.24（不变）。
+
+### 修复
+- 收件箱审批卡和提醒里的时间会持续刷新，显示多久之前到达，不再停在“0 秒钟后”。
+- 「最近关闭」里的会话可以正常打开，不再被弹回原来的选择；Bridge 读不到会话记录时显示说明，不再露出原始报错。
+]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/forsakesoul/palmhelm/releases/tag/v1.0-169</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/forsakesoul/palmhelm/releases/download/v1.0-169/Palmhelm.dmg" length="19417148" type="application/x-apple-diskimage" sparkle:edSignature="HraT1eS7vSZlGY3mF/8IagzV8OQTB7oLX7Zg9PvSh5877id3K7IgyIsD5Gp/drqfgRdOusE0H/QNgkKDWhBtCA=="/>
+    </item>
+    <item>
       <title>Palmhelm 1.0 (168)</title>
       <sparkle:version>168</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>

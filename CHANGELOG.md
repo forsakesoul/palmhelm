@@ -4,6 +4,21 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (174) · 2026-12-15
+
+Built-in Palmhelm Bridge 0.3.26 (unchanged).
+
+### Improved
+- On launch, the sidebar and the conversation you open show what was there last time, marked "Updating", and are replaced in place once synced, with no blank list or placeholder blocks. Pin, archive, delete and group reordering wait until the sync finishes.
+- Switching conversations is instant: the highlight moves right away and the newest lines appear first. Content already in memory shows immediately with a small "Updating" label; if nothing arrives within 10 seconds you see "Couldn't read this conversation yet" and Retry.
+- When an update skips several versions, the update window lists the notes for each version in between (up to the last 10), with a link to the full changelog.
+
+### Fixed
+- When the built-in Bridge has stopped or failed to start, Palmhelm shows "Not connected" and labels the sidebar "showing the last synced snapshot" instead of staying on "Updating".
+- Opening a conversation while offline no longer shows "Updating" and "Couldn't update" at the same time, and sessions whose pane is closed no longer offer a Retry that can't succeed.
+- A long message shown collapsed during startup stays collapsed once connected instead of expanding and jumping.
+- When the Bridge won't start because your Feishu settings differ from those this data folder was first set up with, the status now tells you to restore them in Settings → Feishu or choose a new, empty data folder in Settings → Engine, instead of only saying the setting is invalid.
+
 ## 1.0 (173) · 2026-12-10
 
 Built-in Palmhelm Bridge 0.3.26.

@@ -4,6 +4,14 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (175) · 2026-12-17
+
+内置 Palmhelm Bridge 0.3.27。
+
+### 修复
+- 从 iPhone 新建会话时，如果 agent 一启动就退出，几秒内就提示启动失败，不再停在“启动中”约一分钟；点「重试」会在同一窗格再启动一次。
+- 在 agent 设置自己的标题之前，新会话不再把启动命令（如 `…/claude --model haiku`）当成主题显示。
+
 ## 1.0 (174) · 2026-12-15
 
 内置 Palmhelm Bridge 0.3.26（未变）。

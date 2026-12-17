@@ -4,6 +4,14 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (175) · 2026-12-17
+
+Built-in Palmhelm Bridge 0.3.27.
+
+### Fixed
+- When you start a new session from your iPhone and the agent exits right away, the failure is reported within seconds instead of leaving the app on "Starting" for about a minute. Retry starts the agent again in the same pane.
+- New sessions no longer show their launch command (such as `…/claude --model haiku`) as the topic before the agent sets its own title.
+
 ## 1.0 (174) · 2026-12-15
 
 Built-in Palmhelm Bridge 0.3.26 (unchanged).

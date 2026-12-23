@@ -86,7 +86,7 @@ agent 还在忙时，先把话排上，本轮结束后发送。草稿、等待�
 ## 支持范围与限制
 
 - macOS 15 或更高版本，Apple 芯片（M 系列）的 Mac。
-- 需要安装 [Herdr](https://herdr.dev)。只支持在 Herdr 窗格里运行的 agent。
+- 需要安装 [Herdr](https://herdr.dev)。支持在 Herdr 窗格里运行的 agent，也支持在任意终端用 `ph claude` 或 `ph codex` 启动的 Claude Code、Codex（在 Mac 的「设置 → 引擎 → 终端命令」安装 `ph`）。其他终端会话不能接收 Palmhelm 发出的消息。
 - 新配对的设备默认只读。要从它发消息或审批，须在 Mac 的设备表里改为「可控」。
 - iPhone 版只在美区 App Store 上架，国区暂未上架。
 

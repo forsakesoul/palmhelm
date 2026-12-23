@@ -86,7 +86,7 @@ Connect straight to your Mac on the same network or over Tailscale, with no Palm
 ## Support and limits
 
 - macOS 15 or later, on a Mac with Apple silicon (M-series).
-- [Herdr](https://herdr.dev) is required. Only agents running in Herdr panes are supported.
+- [Herdr](https://herdr.dev) is required. Supported agents are those running in Herdr panes, plus Claude Code and Codex started with `ph claude` or `ph codex` in any terminal (install `ph` on your Mac in Settings → Engine → Terminal command). Other terminal sessions can't receive messages from Palmhelm.
 - A newly paired device is read-only. To send messages or approve from it, set it to "Can control" in the Mac's device table.
 - The iPhone app is on the US App Store; it is not yet on the China mainland App Store.
 

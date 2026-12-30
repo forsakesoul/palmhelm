@@ -4,6 +4,18 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (176) · 2026-12-29
+
+Built-in Palmhelm Bridge 0.3.28.
+
+### Added
+- Claude Code and Codex sessions you start in the Rex terminal multiplexer now show up in Palmhelm, marked "Rex". You can handle their approvals, send messages, add to a running turn and view the terminal; Claude Code sessions also support Send now. Turn on your agent's switch in Settings → Engine → Approval hook, and for Codex also trust the hook under `/hooks`. Sessions that were already running before that, or before you upgraded, appear after you send another message in them. If Rex can't be reached, they show as offline and new messages are refused. Starting a new session in Rex from the app isn't supported.
+
+### Fixed
+- Send now works with Claude Code 2.1.354 again; it had only been queueing the message. On a very busy Mac it may still only queue, and the app tells you when that happens.
+- When Claude started a new turn after Send now, or loaded a skill partway through a turn, later queued messages no longer get stuck.
+- The instructions in the "Pair new device" window now match the current iPhone app, and explain how to check the fingerprint both when you scan the code and when you enter the address by hand.
+
 ## 1.0 (175) · 2026-12-17
 
 Built-in Palmhelm Bridge 0.3.27.

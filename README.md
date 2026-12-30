@@ -12,7 +12,7 @@ English | [中文](README.zh-CN.md)
 
 https://github.com/user-attachments/assets/cfdcb3b5-6b79-473d-aff2-683e375191c1
 
-Claude Code, Codex and other agents run in [Herdr](https://herdr.dev) panes. Palmhelm syncs their sessions to your phone and Mac, so you can read the conversation, queue messages, and handle approvals and questions.
+Claude Code, Codex and other agents run in [Herdr](https://herdr.dev) panes, and Claude Code and Codex can also run in Rex. Palmhelm syncs their sessions to your phone and Mac, so you can read the conversation, queue messages, and handle approvals and questions.
 
 ## What it does
 
@@ -86,7 +86,7 @@ Connect straight to your Mac on the same network or over Tailscale, with no Palm
 ## Support and limits
 
 - macOS 15 or later, on a Mac with Apple silicon (M-series).
-- [Herdr](https://herdr.dev) is required. Supported agents are those running in Herdr panes, plus Claude Code and Codex started with `ph claude` or `ph codex` in any terminal (install `ph` on your Mac in Settings → Engine → Terminal command). Other terminal sessions can't receive messages from Palmhelm.
+- You need one of these: agents running in [Herdr](https://herdr.dev) panes, Claude Code or Codex running in Rex (with that agent's approval hook turned on, which is how Palmhelm finds the session), or Claude Code or Codex started with `ph claude` or `ph codex` in any terminal (install `ph` on your Mac in Settings → Engine → Terminal command). Other terminal sessions can't receive messages from Palmhelm.
 - A newly paired device is read-only. To send messages or approve from it, set it to "Can control" in the Mac's device table.
 - The iPhone app is on the US App Store; it is not yet on the China mainland App Store.
 
@@ -96,12 +96,12 @@ Connect straight to your Mac on the same network or over Tailscale, with no Palm
 - iPhone: [Palmhelm on the US App Store](https://apps.apple.com/us/app/palmhelm/id6833474015) (free; not yet on the China mainland App Store)
 - All releases and checksums: [GitHub Releases](https://github.com/forsakesoul/palmhelm/releases)
 - Download page: <https://forsakesoul.github.io/palmhelm/> (source in [`docs/`](docs/index.html))
-- Command-line users: Palmhelm Bridge also runs on its own, without the Mac app (macOS 13 or later, Apple silicon and Intel). See [bridge-0.3.27](https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.27). The Mac app remains the recommended way.
+- Command-line users: Palmhelm Bridge also runs on its own, without the Mac app (macOS 13 or later, Apple silicon and Intel). See [bridge-0.3.28](https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.28). The Mac app remains the recommended way.
 
 ## Quick start
 
-1. On your Mac, install [Herdr](https://herdr.dev) and start Claude Code, Codex or another agent in one of its panes.
-2. Download and install the Mac app above, and open it.
+1. On your Mac, install [Herdr](https://herdr.dev) and start Claude Code, Codex or another agent in one of its panes. If you use Rex, start Claude Code or Codex there instead.
+2. Download and install the Mac app above, and open it. If you use Rex, also turn on your agent's switch in Settings › Engine › Approval hook (for Codex, run `/hooks` inside it and trust Palmhelm's hook), then send a message in the session so that it appears in Palmhelm.
 3. In Settings › Connection and devices, turn on "Direct https", turn on the local network or Tailscale address, then click "Restart now".
 4. Open "Pair new device" from the main window or the menu bar. On your iPhone, open Palmhelm → Settings → Scan to add a Mac, scan the QR code, check that the short certificate fingerprints match, then tap Pair this Mac. The phone has to be on the same Wi-Fi as the Mac, or in the same Tailscale network.
 5. Your first session appears on the iPhone's Helm tab.

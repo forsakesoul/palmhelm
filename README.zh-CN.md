@@ -12,7 +12,7 @@
 
 https://github.com/user-attachments/assets/d16935c4-b5a3-4e58-8f9e-e71cb3f2a95c
 
-Claude Code、Codex 等 agent 跑在 [Herdr](https://herdr.dev) 窗格里。Palmhelm 把它们的会话同步到手机与 Mac，让你阅读对话、排队发消息、处理审批与提问。
+Claude Code、Codex 等 agent 跑在 [Herdr](https://herdr.dev) 窗格里，Claude Code、Codex 也可以跑在 Rex 里。Palmhelm 把它们的会话同步到手机与 Mac，让你阅读对话、排队发消息、处理审批与提问。
 
 ## 能做什么
 
@@ -86,7 +86,7 @@ agent 还在忙时，先把话排上，本轮结束后发送。草稿、等待�
 ## 支持范围与限制
 
 - macOS 15 或更高版本，Apple 芯片（M 系列）的 Mac。
-- 需要安装 [Herdr](https://herdr.dev)。支持在 Herdr 窗格里运行的 agent，也支持在任意终端用 `ph claude` 或 `ph codex` 启动的 Claude Code、Codex（在 Mac 的「设置 → 引擎 → 终端命令」安装 `ph`）。其他终端会话不能接收 Palmhelm 发出的消息。
+- 支持三种运行方式：在 [Herdr](https://herdr.dev) 窗格里运行的 agent；在 Rex 里运行的 Claude Code、Codex（需打开对应的审批钩子，Palmhelm 靠它发现会话）；在任意终端用 `ph claude` 或 `ph codex` 启动的 Claude Code、Codex（在 Mac 的「设置 → 引擎 → 终端命令」安装 `ph`）。其他终端会话不能接收 Palmhelm 发出的消息。
 - 新配对的设备默认只读。要从它发消息或审批，须在 Mac 的设备表里改为「可控」。
 - iPhone 版只在美区 App Store 上架，国区暂未上架。
 
@@ -96,12 +96,12 @@ agent 还在忙时，先把话排上，本轮结束后发送。草稿、等待�
 - iPhone 版：[美区 App Store 上的 Palmhelm](https://apps.apple.com/us/app/palmhelm/id6833474015)（免费；国区暂未上架）
 - 全部版本与校验值：[GitHub Releases](https://github.com/forsakesoul/palmhelm/releases)
 - 下载页：<https://forsakesoul.github.io/palmhelm/>（源码在 [`docs/`](docs/index.html)）
-- 命令行用户：Palmhelm Bridge 也可以不装 Mac App 单独运行（macOS 13 或更高版本，Apple 芯片与 Intel），见 [bridge-0.3.27](https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.27)。推荐仍是 Mac App。
+- 命令行用户：Palmhelm Bridge 也可以不装 Mac App 单独运行（macOS 13 或更高版本，Apple 芯片与 Intel），见 [bridge-0.3.28](https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.28)。推荐仍是 Mac App。
 
 ## 快速上手
 
-1. 在 Mac 上安装 [Herdr](https://herdr.dev)，在它的窗格里启动 Claude Code、Codex 等 agent。
-2. 下载并安装上面的 Mac App，打开它。
+1. 在 Mac 上安装 [Herdr](https://herdr.dev)，在它的窗格里启动 Claude Code、Codex 等 agent。使用 Rex 的话，直接在 Rex 里启动 Claude Code 或 Codex。
+2. 下载并安装上面的 Mac App，打开它。使用 Rex 的话，再到「设置 › 引擎 › 审批钩子」打开对应 agent 的开关（Codex 还要在里面运行 `/hooks` 信任 Palmhelm 的钩子），然后在会话里发一条消息，它才会出现在 Palmhelm 里。
 3. 在「设置 › 连接与设备」打开「https 直连」，勾选局域网或 Tailscale 地址，然后点「立即重启」。
 4. 从主窗口或菜单栏打开「配对新设备」。iPhone 打开 Palmhelm → 设置 → 扫码添加 Mac，扫描二维码，核对两边的证书短指纹一致，再点「配对这台 Mac」。手机要和 Mac 在同一 Wi-Fi，或同一个 Tailscale 网络。
 5. iPhone 的「指挥台」里出现第一个会话。

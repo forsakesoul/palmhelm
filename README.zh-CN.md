@@ -95,7 +95,7 @@ agent 还在忙时，先把话排上，本轮结束后发送。草稿、等待�
 - Mac 版：[Palmhelm.dmg（最新版）](https://github.com/forsakesoul/palmhelm/releases/latest/download/Palmhelm.dmg)，已通过 Apple 公证。
 - iPhone 版：[美区 App Store 上的 Palmhelm](https://apps.apple.com/us/app/palmhelm/id6833474015)（免费；国区暂未上架）
 - 全部版本与校验值：[GitHub Releases](https://github.com/forsakesoul/palmhelm/releases)
-- 下载页：<https://forsakesoul.github.io/palmhelm/>（源码在 [`docs/`](docs/index.html)）
+- 下载页：<https://palmhelm.forsakesoul.cc/>
 - 命令行用户：Palmhelm Bridge 也可以不装 Mac App 单独运行（macOS 13 或更高版本，Apple 芯片与 Intel），见 [bridge-0.3.28](https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.28)。推荐仍是 Mac App。
 
 ## 快速上手

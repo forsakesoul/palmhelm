@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Palmhelm — 在 iPhone 和 Mac 上指挥终端里的编码 agent</title>
-<meta name="description" content="Palmhelm 在 iPhone 和 Mac 上查看并指挥终端里的编码 agent（Claude Code、Codex 等，经 Herdr 窗格）。数据留在你的 Mac。">
+<meta name="description" content="Palmhelm 在 iPhone 和 Mac 上查看并指挥终端里的编码 agent（Herdr 窗格里的各种 agent，以及 Rex 里的 Claude Code、Codex）。数据留在你的 Mac。">
 <link rel="canonical" href="https://forsakesoul.github.io/palmhelm/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://forsakesoul.github.io/palmhelm/">
 <meta property="og:site_name" content="Palmhelm">
 <meta property="og:title" content="Palmhelm — Run the coding agents in your terminal, from iPhone and Mac">
-<meta property="og:description" content="Follow Claude Code, Codex and other agents running in Herdr panes from your iPhone and Mac: read the conversation, queue messages, and handle approvals and questions. Your data stays on your Mac.">
+<meta property="og:description" content="Follow the coding agents in your Herdr panes, and Claude Code and Codex in Rex, from your iPhone and Mac: read the conversation, queue messages, and handle approvals and questions. Your data stays on your Mac.">
 <meta property="og:image" content="https://forsakesoul.github.io/palmhelm/media/palmhelm-a-en.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="900">
 <meta property="og:image:alt" content="Palmhelm: a terminal build failure on the Mac next to a coding agent task shown on iPhone">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Palmhelm — Run the coding agents in your terminal, from iPhone and Mac">
-<meta name="twitter:description" content="Follow Claude Code, Codex and other agents running in Herdr panes from your iPhone and Mac: read the conversation, queue messages, and handle approvals and questions. Your data stays on your Mac.">
+<meta name="twitter:description" content="Follow the coding agents in your Herdr panes, and Claude Code and Codex in Rex, from your iPhone and Mac: read the conversation, queue messages, and handle approvals and questions. Your data stays on your Mac.">
 <meta name="twitter:image" content="https://forsakesoul.github.io/palmhelm/media/palmhelm-a-en.jpg">
 <meta name="twitter:image:alt" content="Palmhelm: a terminal build failure on the Mac next to a coding agent task shown on iPhone">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,8 +120,8 @@ h1{text-wrap:balance}
   <div class="hero">
     <p class="crumb">macOS · iPhone · 数据留在本机</p>
     <h1>在 iPhone 和 Mac 上，<span class="hi">指挥终端里的编码 agent</span>。</h1>
-    <p class="lead">Claude Code、Codex 等 agent 跑在 Herdr 窗格里。Palmhelm 把它们的会话同步到手机与 Mac，让你阅读对话、排队发消息、处理审批与提问。</p>
-    <p class="note"><strong>需要先安装 <a href="https://herdr.dev">Herdr</a>。</strong>Herdr 是终端里的 agent 多路复用器，agent 要在 Herdr 窗格中运行。</p>
+    <p class="lead">Claude Code、Codex 等 agent 跑在 Herdr 窗格里，Claude Code、Codex 也可以跑在 Rex 里。Palmhelm 把它们的会话同步到手机与 Mac，让你阅读对话、排队发消息、处理审批与提问。</p>
+    <p class="note"><strong>需要先安装 <a href="https://herdr.dev">Herdr</a> 或 Rex。</strong>它们是终端复用器。Herdr 窗格里支持各种 agent，Rex 里支持 Claude Code 和 Codex。</p>
     <div class="ctas"><a class="btn primary" href="https://github.com/forsakesoul/palmhelm/releases/latest/download/Palmhelm.dmg">下载 Mac 版（macOS 15+）</a><a class="btn" href="https://apps.apple.com/us/app/palmhelm/id6833474015">在 App Store 下载 iPhone 版（美区）</a><a class="btn" href="#features-zh">了解功能</a></div>
     <p class="note">已通过 Apple 公证 · <a href="https://github.com/forsakesoul/palmhelm/releases">查看全部版本与校验值 ↗</a></p>
     <video class="video" width="1920" height="1080" controls playsinline preload="none" poster="media/palmhelm-a-zh.jpg" src="media/palmhelm-a-zh.mp4" aria-label="Palmhelm 演示视频"></video>
@@ -152,7 +152,7 @@ h1{text-wrap:balance}
     <h2>下载与安装</h2>
     <ol class="steps">
       <li><span class="num">1</span><div><p>系统要求 macOS 15 或更高版本，Apple 芯片（M 系列）的 Mac。</p></div></li>
-       <li><span class="num">2</span><div><p>安装 <a href="https://herdr.dev">Herdr</a>，并在 Herdr 窗格中运行 Claude Code、Codex 等 agent。</p></div></li>
+       <li><span class="num">2</span><div><p>安装 <a href="https://herdr.dev">Herdr</a>，并在 Herdr 窗格中运行 Claude Code、Codex 等 agent；或在 Rex 里运行 Claude Code、Codex。使用 Rex 时，装好 Palmhelm 后还要在「设置 › 引擎 › 审批钩子」打开对应 agent 的开关（Codex 另需在 <code>/hooks</code> 里信任它），再在会话里发一条消息，会话才会出现。</p></div></li>
       <li><span class="num">3</span><div><p>下载 Palmhelm.dmg，打开后把 Palmhelm 拖入“应用程序”。</p></div></li>
       <li><span class="num">4</span><div><p>首次打开 Palmhelm，然后在 iPhone 上与这台 Mac 配对。</p></div></li>
       <li><span class="num">5</span><div><p>离开局域网时，用 Tailscale 连接同一台 Mac。iPhone 版在<a href="https://apps.apple.com/us/app/palmhelm/id6833474015">美区 App Store</a>免费下载（国区暂未上架）。</p></div></li>
@@ -160,7 +160,7 @@ h1{text-wrap:balance}
     <h3 class="sub">更新</h3>
     <p>从 1.0 (159) 起，开启自动下载时，Palmhelm 会在后台下载新版本，退出时安装；也可以在菜单栏菜单或「设置 › 关于」里手动检查更新。更早的版本需要先下载新的 Palmhelm.dmg，拖入“应用程序”覆盖一次。数据保存在 Mac 的数据目录里，位于 App 之外，替换 App 不影响这些数据。</p>
     <h3 class="sub">命令行用户：只用 Bridge</h3>
-    <p>推荐安装 Palmhelm for Mac。习惯命令行、不想装 Mac App 时，也可以单独运行 Palmhelm Bridge：从 <a href="https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.27">bridge-0.3.27</a> 下载对应芯片的二进制（Apple 芯片或 Intel，macOS 13 或更高版本），运行 <code>palmhelm-bridge up</code> 启动，再运行 <code>palmhelm-bridge pair --qr</code> 用 iPhone 扫码配对。完整步骤见该版本的发行说明。</p>
+    <p>推荐安装 Palmhelm for Mac。习惯命令行、不想装 Mac App 时，也可以单独运行 Palmhelm Bridge：从 <a href="https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.28">bridge-0.3.28</a> 下载对应芯片的二进制（Apple 芯片或 Intel，macOS 13 或更高版本），运行 <code>palmhelm-bridge up</code> 启动，再运行 <code>palmhelm-bridge pair --qr</code> 用 iPhone 扫码配对。完整步骤见该版本的发行说明。</p>
   </section>
   <section>
     <div class="card why"><h2>隐私</h2><p>数据留在你的 Mac。会话记录、消息与审批都保存在本机数据目录。</p><p>对话与数据在你的设备之间直接传输，没有 Palmhelm 自己的服务器。可选的飞书通道经飞书传输，iPhone 推送经 Apple 送达；Tailscale 无法直连时，会经其加密中继。</p><p>Bridge 只在局域网或 Tailscale 地址上提供接口：TLS 加密，并需要设备令牌。</p></div>
@@ -171,8 +171,8 @@ h1{text-wrap:balance}
   <div class="hero">
     <p class="crumb">macOS · iPhone · data stays on your Mac</p>
     <h1>Run the coding agents in your terminal, <br><span class="hi">from iPhone and Mac</span>.</h1>
-    <p class="lead">Claude Code, Codex and other agents run in Herdr panes. Palmhelm syncs their sessions to your phone and Mac, so you can read the conversation, queue messages, and handle approvals and questions.</p>
-    <p class="note"><strong>Requires <a href="https://herdr.dev">Herdr</a> first.</strong> Herdr is a terminal multiplexer for coding agents; the agents must run in Herdr panes.</p>
+    <p class="lead">Claude Code, Codex and other agents run in Herdr panes, and Claude Code and Codex can also run in Rex. Palmhelm syncs their sessions to your phone and Mac, so you can read the conversation, queue messages, and handle approvals and questions.</p>
+    <p class="note"><strong>Requires <a href="https://herdr.dev">Herdr</a> or Rex first.</strong> Both are terminal multiplexers. Any supported agent works in Herdr panes; Claude Code and Codex work in Rex.</p>
     <div class="ctas"><a class="btn primary" href="https://github.com/forsakesoul/palmhelm/releases/latest/download/Palmhelm.dmg">Download for Mac (macOS 15+)</a><a class="btn" href="https://apps.apple.com/us/app/palmhelm/id6833474015">Get the iPhone app on the App Store</a><a class="btn" href="#features-en">What it does</a></div>
     <p class="note">Notarized by Apple · <a href="https://github.com/forsakesoul/palmhelm/releases">All releases and checksums ↗</a></p>
     <video class="video" width="1920" height="1080" controls playsinline preload="none" poster="media/palmhelm-a-en.jpg" src="media/palmhelm-a-en.mp4" aria-label="Palmhelm demo video"></video>
@@ -203,7 +203,7 @@ h1{text-wrap:balance}
     <h2>Download and install</h2>
     <ol class="steps">
       <li><span class="num">1</span><div><p>Requires macOS 15 or later on an Apple silicon (M-series) Mac.</p></div></li>
-       <li><span class="num">2</span><div><p>Install <a href="https://herdr.dev">Herdr</a> and run Claude Code, Codex and other agents in Herdr panes.</p></div></li>
+       <li><span class="num">2</span><div><p>Install <a href="https://herdr.dev">Herdr</a> and run Claude Code, Codex and other agents in Herdr panes, or run Claude Code or Codex in Rex. With Rex, once Palmhelm is installed, also turn on your agent's switch in Settings › Engine › Approval hook (for Codex, also trust it under <code>/hooks</code>), then send a message in the session so that it appears.</p></div></li>
       <li><span class="num">3</span><div><p>Download Palmhelm.dmg, open it, and drag Palmhelm into Applications.</p></div></li>
       <li><span class="num">4</span><div><p>Open Palmhelm for the first time, then pair your iPhone with this Mac.</p></div></li>
       <li><span class="num">5</span><div><p>Away from your network, connect to the same Mac over Tailscale. Get the iPhone app free on the <a href="https://apps.apple.com/us/app/palmhelm/id6833474015">App Store</a> (US).</p></div></li>
@@ -211,7 +211,7 @@ h1{text-wrap:balance}
     <h3 class="sub">Updates</h3>
     <p>From 1.0 (159), when automatic downloads are on, Palmhelm downloads new versions in the background and installs them when you quit; you can also check for updates from the menu bar menu or Settings › About. On earlier versions, download the new Palmhelm.dmg once and drag it into Applications to replace the app. Your data is stored in the Mac's data directory, outside the app, and replacing the app does not affect it.</p>
     <h3 class="sub">Command-line users: Bridge only</h3>
-    <p>Palmhelm for Mac is the recommended way. If you prefer the command line and would rather not install the Mac app, you can run Palmhelm Bridge on its own: download the binary for your Mac (Apple silicon or Intel, macOS 13 or later) from <a href="https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.27">bridge-0.3.27</a>, start it with <code>palmhelm-bridge up</code>, then run <code>palmhelm-bridge pair --qr</code> and scan the code with your iPhone. The release notes have the full steps.</p>
+    <p>Palmhelm for Mac is the recommended way. If you prefer the command line and would rather not install the Mac app, you can run Palmhelm Bridge on its own: download the binary for your Mac (Apple silicon or Intel, macOS 13 or later) from <a href="https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.28">bridge-0.3.28</a>, start it with <code>palmhelm-bridge up</code>, then run <code>palmhelm-bridge pair --qr</code> and scan the code with your iPhone. The release notes have the full steps.</p>
   </section>
   <section>
     <div class="card why"><h2>Privacy</h2><p>Your data stays on your Mac. Session records, messages and approvals are stored in the local data directory.</p><p>Conversations and data travel directly between your devices, with no Palmhelm server in between. The optional Feishu channel goes through Feishu, iPhone push notifications go through Apple, and when Tailscale cannot connect directly it uses its encrypted relay.</p><p>The Bridge serves only on LAN or Tailscale addresses: TLS encrypted, and every request needs a device token.</p></div>

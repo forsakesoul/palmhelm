@@ -4,6 +4,18 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (176) · 2026-12-29
+
+内置 Palmhelm Bridge 0.3.28。
+
+### 新增
+- 在 Rex 终端复用器里启动的 Claude Code、Codex 会话，现在会出现在 Palmhelm 里，并标有“Rex”。可以处理审批、发消息、插话和查看终端画面；Claude Code 会话还支持「立即发送」。需要在「设置 → 引擎 → 审批钩子」打开对应 agent 的开关，Codex 还要在 `/hooks` 里信任这个钩子；打开之前或升级前已在运行的会话，要再发一条消息才会出现。读不到 Rex 时，会话显示离线，新消息会被拒绝。暂不支持从 App 在 Rex 里新建会话。
+
+### 修复
+- 「立即发送」重新适配 Claude Code 2.1.354，之前只会排队。Mac 非常繁忙时仍可能只排队，App 会提示。
+- 「立即发送」后 Claude 另起一轮，或一轮中途加载技能时，后面排队的消息不再卡住。
+- 「配对新设备」窗口里的说明改成 iPhone 上现在的入口和步骤，分别写明扫码和手动输入地址时怎么核对指纹。
+
 ## 1.0 (175) · 2026-12-17
 
 内置 Palmhelm Bridge 0.3.27。

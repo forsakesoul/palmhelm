@@ -4,6 +4,15 @@ Public releases of Palmhelm for Mac. Installers are on [Releases](https://github
 
 [中文版](CHANGELOG.zh-CN.md)
 
+## 1.0 (177) · 2026-12-31
+
+Built-in Palmhelm Bridge 0.3.29.
+
+### Fixed
+- Codex sessions in Rex are no longer sometimes shown as plain terminal sessions that you can't message. This happened when the Codex program on your Mac also went by another file name, for example when it was installed through a wrapper.
+- Adding to a turn that has just started in a Rex session is less likely to be refused with "the current turn has ended or changed".
+- If you message a session in Rex, `ph` or a regular terminal after its agent has exited, the reason now says no online agent was found, not that Herdr is unavailable.
+
 ## 1.0 (176) · 2026-12-29
 
 Built-in Palmhelm Bridge 0.3.28.

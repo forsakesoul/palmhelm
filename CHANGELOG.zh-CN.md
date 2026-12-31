@@ -4,6 +4,15 @@ Palmhelm for Mac 的公开版本。安装包见 [Releases](https://github.com/fo
 
 [English](CHANGELOG.md)
 
+## 1.0 (177) · 2026-12-31
+
+内置 Palmhelm Bridge 0.3.29。
+
+### 修复
+- Rex 里的 Codex 会话不再时而被当成普通终端会话、无法发消息。Mac 上的 Codex 程序另有别的文件名时（例如通过包装器安装），之前会遇到这个问题。
+- 在 Rex 会话里，一轮刚开始时插话，被误报“当前回合已结束或已变化”而没发出去的情况会减少。
+- Rex、`ph` 或普通终端会话里的 agent 退出后再发消息，拒绝原因改为“未找到在线的目标 agent”，不再写成 Herdr 暂不可用。
+
 ## 1.0 (176) · 2026-12-29
 
 内置 Palmhelm Bridge 0.3.28。

@@ -96,7 +96,7 @@ Connect straight to your Mac on the same network or over Tailscale, with no Palm
 - iPhone: [Palmhelm on the US App Store](https://apps.apple.com/us/app/palmhelm/id6833474015) (free; not yet on the China mainland App Store)
 - All releases and checksums: [GitHub Releases](https://github.com/forsakesoul/palmhelm/releases)
 - Download page: <https://palmhelm.forsakesoul.cc/#en>
-- Command-line users: Palmhelm Bridge also runs on its own, without the Mac app (macOS 13 or later, Apple silicon and Intel). See [bridge-0.3.28](https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.28). The Mac app remains the recommended way.
+- Command-line users: Palmhelm Bridge also runs on its own, without the Mac app (macOS 13 or later, Apple silicon and Intel). See [bridge-0.3.29](https://github.com/forsakesoul/palmhelm/releases/tag/bridge-0.3.29). The Mac app remains the recommended way.
 
 ## Quick start
 

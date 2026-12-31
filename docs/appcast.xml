@@ -6,6 +6,214 @@
     <description>Palmhelm Mac 正式版更新源（Sparkle）。条目由发版流程追加：先发布 GitHub Release，再合入本文件。</description>
     <language>zh-CN</language>
     <item>
+      <title>Palmhelm 1.0 (177)</title>
+      <sparkle:version>177</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+    ## 1.0 (177) · 2026-12-31
+
+    Built-in Palmhelm Bridge 0.3.29.
+
+    ### Fixed
+    - Codex sessions in Rex are no longer sometimes shown as plain terminal sessions that you can't message. This happened when the Codex program on your Mac also went by another file name, for example when it was installed through a wrapper.
+    - Adding to a turn that has just started in a Rex session is less likely to be refused with "the current turn has ended or changed".
+    - If you message a session in Rex, `ph` or a regular terminal after its agent has exited, the reason now says no online agent was found, not that Herdr is unavailable.
+
+    ## 1.0 (176) · 2026-12-29
+
+    Built-in Palmhelm Bridge 0.3.28.
+
+    ### Added
+    - Claude Code and Codex sessions you start in the Rex terminal multiplexer now show up in Palmhelm, marked "Rex". You can handle their approvals, send messages, add to a running turn and view the terminal; Claude Code sessions also support Send now. Turn on your agent's switch in Settings → Engine → Approval hook, and for Codex also trust the hook under `/hooks`. Sessions that were already running before that, or before you upgraded, appear after you send another message in them. If Rex can't be reached, they show as offline and new messages are refused. Starting a new session in Rex from the app isn't supported.
+
+    ### Fixed
+    - Send now works with Claude Code 2.1.354 again; it had only been queueing the message. On a very busy Mac it may still only queue, and the app tells you when that happens.
+    - When Claude started a new turn after Send now, or loaded a skill partway through a turn, later queued messages no longer get stuck.
+    - The instructions in the "Pair new device" window now match the current iPhone app, and explain how to check the fingerprint both when you scan the code and when you enter the address by hand.
+
+    ## 1.0 (175) · 2026-12-17
+
+    Built-in Palmhelm Bridge 0.3.27.
+
+    ### Fixed
+    - When you start a new session from your iPhone and the agent exits right away, the failure is reported within seconds instead of leaving the app on "Starting" for about a minute. Retry starts the agent again in the same pane.
+    - New sessions no longer show their launch command (such as `…/claude --model haiku`) as the topic before the agent sets its own title.
+
+    ## 1.0 (174) · 2026-12-15
+
+    Built-in Palmhelm Bridge 0.3.26 (unchanged).
+
+    ### Improved
+    - On launch, the sidebar and the conversation you open show what was there last time, marked "Updating", and are replaced in place once synced, with no blank list or placeholder blocks. Pin, archive, delete and group reordering wait until the sync finishes.
+    - Switching conversations is instant: the highlight moves right away and the newest lines appear first. Content already in memory shows immediately with a small "Updating" label; if nothing arrives within 10 seconds you see "Couldn't read this conversation yet" and Retry.
+    - When an update skips several versions, the update window lists the notes for each version in between (up to the last 10), with a link to the full changelog.
+
+    ### Fixed
+    - When the built-in Bridge has stopped or failed to start, Palmhelm shows "Not connected" and labels the sidebar "showing the last synced snapshot" instead of staying on "Updating".
+    - Opening a conversation while offline no longer shows "Updating" and "Couldn't update" at the same time, and sessions whose pane is closed no longer offer a Retry that can't succeed.
+    - A long message shown collapsed during startup stays collapsed once connected instead of expanding and jumping.
+    - When the Bridge won't start because your Feishu settings differ from those this data folder was first set up with, the status now tells you to restore them in Settings → Feishu or choose a new, empty data folder in Settings → Engine, instead of only saying the setting is invalid.
+
+    ## 1.0 (173) · 2026-12-10
+
+    Built-in Palmhelm Bridge 0.3.26.
+
+    ### Improved
+    - With the Paper theme, the Search, Archived, Remote Mac and Pairing windows now use the paper background for the title bar and list instead of system white.
+    - The search hint now follows what you type (type at least 2 characters / press Return to search).
+    - The bundled Bridge logs why a lock-screen push was skipped or accepted.
+
+    ## 1.0 (172) · 2026-12-09
+
+    Built-in Palmhelm Bridge 0.3.25.
+
+    ### Fixed
+    - A message you send from Palmhelm to a session started with `ph claude` (or `palmhelm-bridge run`) is marked done once the agent's reply ends, instead of staying at "Delivered · turn in progress" and later showing as unconfirmed.
+
+    ## 1.0 (171) · 2026-12-09
+
+    Built-in Palmhelm Bridge 0.3.24 (unchanged).
+
+    ### Fixed
+    - A session opened from Recently closed stays in that section and is highlighted, instead of moving out of the list.
+    - Sessions that are no longer on the Bridge show their name at the top instead of "Chat".
+    - When a session is no longer on the Bridge, the Retry button for reading its transcript is no longer shown, since it can't succeed.
+
+    ## 1.0 (170) · 2026-12-09
+
+    Built-in Palmhelm Bridge 0.3.24 (unchanged).
+
+    ### Fixed
+    - Palmhelm no longer uses a lot of CPU when its window is in the background while a conversation is still loading. Loading placeholders stop animating when the window isn't active, and after 10 seconds.
+
+    ## 1.0 (169) · 2026-12-09
+
+    Built-in Palmhelm Bridge 0.3.24 (unchanged).
+
+    ### Fixed
+    - Times on inbox approval cards and alerts keep updating and show how long ago something arrived, instead of staying at "in 0 seconds".
+    - Sessions under Recently closed open normally instead of jumping back to the previous selection. If the Bridge can no longer read a session's transcript, a short explanation replaces the raw error.
+
+    ## 1.0 (168) · 2026-12-09
+
+    Built-in Palmhelm Bridge 0.3.24 (previously 0.3.23).
+
+    ### Added
+    - Settings → Engine has a "Terminal command" section that installs `ph` into ~/.local/bin. Start Claude or Codex with `ph claude` or `ph codex`, and you can send messages to that session from your iPhone and Mac.
+    - Sessions in a plain terminal (not started with `ph` or in Herdr) no longer show a message box, because they can't receive messages; a short note says so instead. The session header shows "Plain terminal" or "palmhelm run" for these sessions.
+
+    ### Improved
+    - Scrolling to the top of a session loads older messages automatically.
+    - Approvals whose result was still being confirmed settle as soon as the final state arrives from the Bridge.
+    - Built-in Bridge 0.3.24: when the Bridge can't start, the reason (including which process holds the port) and a redacted diagnostic report are available, and `palmhelm-bridge diagnose` prints the report on demand.
+
+    [Full changelog](https://github.com/forsakesoul/palmhelm/blob/main/CHANGELOG.md)
+    ]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+    ## 1.0 (177) · 2026-12-31
+
+    内置 Palmhelm Bridge 0.3.29。
+
+    ### 修复
+    - Rex 里的 Codex 会话不再时而被当成普通终端会话、无法发消息。Mac 上的 Codex 程序另有别的文件名时（例如通过包装器安装），之前会遇到这个问题。
+    - 在 Rex 会话里，一轮刚开始时插话，被误报“当前回合已结束或已变化”而没发出去的情况会减少。
+    - Rex、`ph` 或普通终端会话里的 agent 退出后再发消息，拒绝原因改为“未找到在线的目标 agent”，不再写成 Herdr 暂不可用。
+
+    ## 1.0 (176) · 2026-12-29
+
+    内置 Palmhelm Bridge 0.3.28。
+
+    ### 新增
+    - 在 Rex 终端复用器里启动的 Claude Code、Codex 会话，现在会出现在 Palmhelm 里，并标有“Rex”。可以处理审批、发消息、插话和查看终端画面；Claude Code 会话还支持「立即发送」。需要在「设置 → 引擎 → 审批钩子」打开对应 agent 的开关，Codex 还要在 `/hooks` 里信任这个钩子；打开之前或升级前已在运行的会话，要再发一条消息才会出现。读不到 Rex 时，会话显示离线，新消息会被拒绝。暂不支持从 App 在 Rex 里新建会话。
+
+    ### 修复
+    - 「立即发送」重新适配 Claude Code 2.1.354，之前只会排队。Mac 非常繁忙时仍可能只排队，App 会提示。
+    - 「立即发送」后 Claude 另起一轮，或一轮中途加载技能时，后面排队的消息不再卡住。
+    - 「配对新设备」窗口里的说明改成 iPhone 上现在的入口和步骤，分别写明扫码和手动输入地址时怎么核对指纹。
+
+    ## 1.0 (175) · 2026-12-17
+
+    内置 Palmhelm Bridge 0.3.27。
+
+    ### 修复
+    - 从 iPhone 新建会话时，如果 agent 一启动就退出，几秒内就提示启动失败，不再停在“启动中”约一分钟；点「重试」会在同一窗格再启动一次。
+    - 在 agent 设置自己的标题之前，新会话不再把启动命令（如 `…/claude --model haiku`）当成主题显示。
+
+    ## 1.0 (174) · 2026-12-15
+
+    内置 Palmhelm Bridge 0.3.26（未变）。
+
+    ### 改进
+    - 启动时侧栏和打开的会话先显示上次的内容，带“正在更新”，同步完成后原位替换，不出空白列表或灰块；同步完成前不能钉住、归档、删除或调整分组顺序。
+    - 切换会话即时响应：高亮立刻切换，最新的几行先显示。内存里已有内容时直接显示并带“正在更新”小字；10 秒内没读到时显示“还没读到会话记录”和「重试」。
+    - 应用内更新跨多个版本时，更新窗口列出中间每一版的说明（最近 10 版），末尾附完整更新记录链接。
+
+    ### 修复
+    - 内置 Bridge 已停止或启动失败时显示“未连接”，侧栏标明“以下是上次同步的快照”，不再一直显示“正在更新”。
+    - 离线打开会话不再同时显示“正在更新”和“无法更新”；窗格已关闭的会话不再显示点了也无效的「重试」。
+    - 启动恢复期间折叠显示的长消息，连上后保持折叠，不再展开跳动。
+    - Bridge 因飞书设置与数据目录首次启用时不一致而无法启动时，状态行改为说明去 设置 → 飞书 恢复当时的配置，或在 设置 → 引擎 换一个新的空数据目录，不再只说“配置无效”。
+
+    ## 1.0 (173) · 2026-12-10
+
+    内置 Palmhelm Bridge 0.3.26。
+
+    ### 改进
+    - 纸感主题下，搜索、已归档、远程 Mac 连接、配对窗口的标题栏和列表改用纸色页底，不再是系统白底。
+    - 搜索提示随输入变化（至少输入 2 个字符 / 按回车搜索会话内容）。
+    - 内置 Bridge 日志记下锁屏推送未发送或已接受的原因。
+
+    ## 1.0 (172) · 2026-12-09
+
+    内置 Palmhelm Bridge 0.3.25。
+
+    ### 修复
+    - 从 Palmhelm 发给用 `ph claude`（或 `palmhelm-bridge run`）启动的会话的消息，在 agent 回复结束后标为已完成，不再一直停在“已送达 · 回合进行中”、之后变成送达待确认。
+
+    ## 1.0 (171) · 2026-12-09
+
+    内置 Palmhelm Bridge 0.3.24（不变）。
+
+    ### 修复
+    - 从「最近关闭」打开的会话会留在这个分区并高亮，不再从列表里消失。
+    - 已不在 Bridge 列表里的会话，顶部显示会话名，不再显示「对话」。
+    - 会话已不在 Bridge 列表里时，不再显示读取会话记录的「重试」按钮（重试也读不到）。
+
+    ## 1.0 (170) · 2026-12-09
+
+    内置 Palmhelm Bridge 0.3.24（不变）。
+
+    ### 修复
+    - Palmhelm 窗口在后台、会话还没加载出来时，不再持续占用大量 CPU：窗口不在前台时加载占位条不再闪动，超过 10 秒也会停下。
+
+    ## 1.0 (169) · 2026-12-09
+
+    内置 Palmhelm Bridge 0.3.24（不变）。
+
+    ### 修复
+    - 收件箱审批卡和提醒里的时间会持续刷新，显示多久之前到达，不再停在“0 秒钟后”。
+    - 「最近关闭」里的会话可以正常打开，不再被弹回原来的选择；Bridge 读不到会话记录时显示说明，不再露出原始报错。
+
+    ## 1.0 (168) · 2026-12-09
+
+    内置 Palmhelm Bridge 0.3.24（此前为 0.3.23）。
+
+    ### 新增
+    - 设置 → 引擎新增「终端命令」，可把 `ph` 安装到 ~/.local/bin。用 `ph claude` 或 `ph codex` 启动的会话，可以从 iPhone 和 Mac 发消息。
+    - 普通终端里的会话（不是用 `ph` 启动，也不在 Herdr 里）不能接收消息，不再显示输入框，改为一行说明；会话标题区会显示“普通终端”或“palmhelm run”。
+
+    ### 改进
+    - 会话页滚到顶部时自动加载更早的记录。
+    - 结果还在核对中的审批，收到 Bridge 的最终状态后会立即确定。
+    - 内置 Bridge 0.3.24：Bridge 启动失败时会说明原因（包括哪个进程占着端口）并给出脱敏的诊断报告，`palmhelm-bridge diagnose` 可以随时打印这份报告。
+
+    [完整更新记录](https://github.com/forsakesoul/palmhelm/blob/main/CHANGELOG.zh-CN.md)
+    ]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/forsakesoul/palmhelm/releases/tag/v1.0-177</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/forsakesoul/palmhelm/releases/download/v1.0-177/Palmhelm.dmg" length="19903755" type="application/x-apple-diskimage" sparkle:edSignature="ZLHcL80W4oCPFysA1qgFG26IghjzkadHGzStkwM67vQt4y1egwTxJ1vt7ql/XLPMyFPKaeRoki6wMdAzucJIAA=="/>
+    </item>
+    <item>
       <title>Palmhelm 1.0 (176)</title>
       <sparkle:version>176</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
